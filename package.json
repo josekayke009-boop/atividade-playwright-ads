@@ -1,0 +1,25 @@
+{
+  "name": "atividade-playwright-ads",
+  "version": "1.0.0",
+  "description": "Atividade prática de Teste e Qualidade de Software (ADS): automação dos casos de teste 1 a 10 do site Automation Exercise com Playwright e JavaScript.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "testes",
+    "automacao",
+    "qualidade-de-software"
+  ],
+  "author": "José Kaike Gomes dos Santos e João Manoel da Silva Oliveira",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}

@@ -1,0 +1,12 @@
+Running 10 tests using 3 workers
+  ok  1 [chromium] › tests\autenticacao\tc03-login-incorreto.spec.js:6:3 › TC03 - Login User with incorrect email and password › Tentar login com e-mail e senha incorretos (6.9s)
+  ok  2 [chromium] › tests\autenticacao\tc02-login-correto.spec.js:18:3 › TC02 - Login User with correct email and password › Fazer login com e-mail e senha corretos e excluir a conta (9.9s)
+  ok  3 [chromium] › tests\autenticacao\tc01-registrar-usuario.spec.js:14:3 › TC01 - Register User › Cadastrar um novo usuário e excluir a conta em seguida (12.6s)
+  ok  5 [chromium] › tests\autenticacao\tc05-email-existente.spec.js:18:3 › TC05 - Register User with existing email › Tentar cadastrar um e-mail que já existe (8.9s)
+  ok  4 [chromium] › tests\autenticacao\tc04-logout.spec.js:18:3 › TC04 - Logout User › Fazer login e depois logout (12.2s)
+  ok  6 [chromium] › tests\paginas\tc06-formulario-contato.spec.js:10:3 › TC06 - Contact Us Form › Enviar o formulário Contact Us com arquivo anexado (10.1s)
+  ok  7 [chromium] › tests\paginas\tc07-pagina-test-cases.spec.js:5:3 › TC07 - Verify Test Cases Page › Abrir a página Test Cases pelo menu (4.1s)
+  ok  8 [chromium] › tests\paginas\tc10-inscricao-home.spec.js:6:3 › TC10 - Verify Subscription in home page › Assinar a newsletter pelo rodapé da página inicial (7.7s)
+  ok  9 [chromium] › tests\produtos\tc08-produtos-e-detalhes.spec.js:5:3 › TC08 - Verify All Products and product detail page › Listar todos os produtos e abrir o detalhe do primeiro (6.3s)
+  ok 10 [chromium] › tests\produtos\tc09-buscar-produto.spec.js:9:3 › TC09 - Search Product › Buscar produtos pelo termo "Jeans" (8.5s)
+  10 passed (32.7s)
